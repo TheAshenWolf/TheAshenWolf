@@ -10,6 +10,8 @@ I like digging into existing code and modding.
   [#23](https://github.com/PoctorDepper/LevelPlus/pull/23)
 - **WakaTimeForUE:** WakaTime plugin for Unreal Engine (C++)
 
+---
+
 My own Unity projects are written by me, but are mostly in private repositories. I can show code on request.
 
 AI generated code is used for fun projects and quick tools for personal use, written in languages I don't work in.
