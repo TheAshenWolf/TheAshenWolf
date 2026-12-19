@@ -1,9 +1,9 @@
-Senior Unity Developer
+# Senior Unity Developer
 > Optimization · Debugging · Console Porting
 
 I like digging into existing code and modding.
 
-## Highlights
+### Highlights
 - **EnemyModifiers (tModLoader):** Rewrote NetCode, fixing major desync issues. [Merged upstream](https://github.com/Fargo-Team/EnemyModifiers/pull/3)
 - **LevelPlus (tModLoader):** Features and patches for 1.1.7 and 1.2.0.
   [#22](https://github.com/PoctorDepper/LevelPlus/pull/22),
