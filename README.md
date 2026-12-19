@@ -1,16 +1,16 @@
-## Hi there 👋
+Senior Unity Developer
+> Optimization · Debugging · Console Porting
 
-<!--
-**TheAshenWolf/TheAshenWolf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like digging into existing code and modding.
 
-Here are some ideas to get you started:
+## Highlights
+- **EnemyModifiers (tModLoader):** Rewrote NetCode, fixing major desync issues. [Merged upstream](https://github.com/Fargo-Team/EnemyModifiers/pull/3)
+- **LevelPlus (tModLoader):** Features and patches for 1.1.7 and 1.2.0.
+  [#22](https://github.com/PoctorDepper/LevelPlus/pull/22),
+  [#23](https://github.com/PoctorDepper/LevelPlus/pull/23)
+- **WakaTimeForUE:** WakaTime plugin for Unreal Engine (C++)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My own Unity projects are written by me, but are mostly in private repositories. I can show code on request.
+
+AI generated code is used for fun projects and quick tools for personal use, written in languages I don't work in.
+They are made public for ease of sharing with friends.
